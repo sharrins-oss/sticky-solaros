@@ -1,0 +1,12 @@
+{
+ "layout": {"columns": 2, "rows": 4},
+ "items": [
+  {"name":"Weather","icon":"cloudy","command":"lua /weather.lua","column":0,"row":0},
+  {"name":"Books","icon":"book","command":"lua /page3.lua","column":1,"row":0},
+  {"name":"Writing","icon":"pencil","command":"lua /page5.lua","column":0,"row":1},
+  {"name":"RSS","icon":"rss","command":"lua /rss.lua","column":1,"row":1},
+  {"name":"Browse","icon":"globe","command":"lua /browse.lua","column":0,"row":2},
+  {"name":"Util","icon":"wrench","command":"lua /page4.lua","column":0,"row":3},
+  {"name":"Games","icon":"play-circle","command":"lua /page2.lua","column":1,"row":3}
+ ]
+}

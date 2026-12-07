@@ -1,0 +1,9 @@
+{
+ "layout": {"columns": 2, "rows": 2},
+ "items": [
+  {"name":"Writer","icon":"pencil","command":"lua /writer_files.lua","column":0,"row":0},
+  {"name":"Sync","icon":"cloud-upload","command":"lua /sync.lua","column":1,"row":0},
+  {"name":"Apps","icon":"home","command":"lua /page1.lua","column":0,"row":1},
+  {"name":"Games","icon":"grid-four-up","command":"lua /page2.lua","column":1,"row":1}
+ ]
+}

@@ -1,0 +1,5 @@
+# One feed per line:  Name | URL   (or just the URL). Lines starting with # *are ignored.
+BBC News | https://feeds.bbci.co.uk/news/rss.xml
+Guardian UK | https://www.theguardian.com/uk-news/rss
+Guardian Food | https://www.theguardian.com/food/rss
+Guardian world | https://www.theguardian.com/world/rss

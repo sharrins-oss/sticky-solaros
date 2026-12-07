@@ -1,0 +1,17 @@
+{
+ "layout": {"columns": 2, "rows": 6},
+ "items": [
+  {"name":"Sudoku","icon":"grid-three-up","command":"lua /sudoku.lua","column":0,"row":0},
+  {"name":"Game Boy","icon":"play-circle","command":"lua /gb_files.lua","column":1,"row":0},
+  {"name":"Crosswords","icon":"text","command":"lua /crossword.lua","column":0,"row":1},
+  {"name":"Talos","icon":"eye","command":"lua /talos.lua","column":1,"row":1},
+  {"name":"Invaders","icon":"bug","command":"invaders","column":0,"row":2},
+  {"name":"Tetris","icon":"puzzle-piece","command":"lua /tetris.lua","column":1,"row":2},
+  {"name":"Card games","icon":"heart","command":"lua /page6.lua","column":0,"row":3},
+  {"name":"Mah jong","icon":"layers","command":"lua /mahjong.lua","column":1,"row":3},
+  {"name":"Baubles","icon":"target","command":"lua /baubles.lua","column":0,"row":4},
+  {"name":"Five Letters","icon":"grid-four-up","command":"lua /fiveletters.lua","column":1,"row":4},
+  {"name":"Apps","icon":"home","command":"lua /page1.lua","column":0,"row":5},
+  {"name":"Util","icon":"wrench","command":"lua /page4.lua","column":1,"row":5}
+ ]
+}

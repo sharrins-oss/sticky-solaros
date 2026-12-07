@@ -1,0 +1,11 @@
+{
+ "layout": {"columns": 2, "rows": 3},
+ "items": [
+  {"name":"Poker","icon":"british-pound","command":"lua /poker.lua","column":0,"row":0},
+  {"name":"Cribbage","icon":"pin","command":"lua /crib.lua","column":1,"row":0},
+  {"name":"Solitaire","icon":"person","command":"lua /sol.lua","column":0,"row":1},
+  {"name":"Gwent","icon":"star","command":"lua /gwent.lua","column":1,"row":1},
+  {"name":"Apps","icon":"home","command":"lua /page1.lua","column":0,"row":2},
+  {"name":"Games","icon":"grid-four-up","command":"lua /page2.lua","column":1,"row":2}
+ ]
+}

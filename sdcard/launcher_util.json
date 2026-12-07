@@ -1,0 +1,13 @@
+{
+ "layout": {"columns": 2, "rows": 4},
+ "items": [
+  {"name":"Wi-Fi","icon":"wifi","command":"lua /wifijoin.lua","column":0,"row":0},
+  {"name":"Power","icon":"power-standby","command":"lua /power.lua","column":1,"row":0},
+  {"name":"Calc","icon":"calculator","command":"lua /calculator.lua","column":0,"row":1},
+  {"name":"Timer","icon":"timer","command":"lua /timer.lua","column":1,"row":1},
+  {"name":"Rotation","icon":"loop-circular","command":"lua /rotlock.lua","column":0,"row":2},
+  {"name":"Clock Sync","icon":"clock","command":"lua /synctime.lua","column":1,"row":2},
+  {"name":"Apps","icon":"home","command":"lua /page1.lua","column":0,"row":3},
+  {"name":"Games","icon":"play-circle","command":"lua /page2.lua","column":1,"row":3}
+ ]
+}

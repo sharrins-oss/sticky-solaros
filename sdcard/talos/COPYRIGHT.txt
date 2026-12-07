@@ -1,0 +1,9 @@
+The story text in act1.lua to act4.lua is from the novel Talos by Stephen
+Harrington. Copyright Stephen Harrington. All rights reserved.
+
+It is included only so the Talos game in this pack can run on your device.
+Please do not copy, republish or redistribute it separately.
+
+The novel is on Amazon: https://www.amazon.com/dp/B0FVVYRPSD
+
+The game engine (/talos.lua) is part of this project and is MIT licensed.

@@ -1,0 +1,9 @@
+{
+ "layout": {"columns": 2, "rows": 2},
+ "items": [
+  {"name":"Read books","icon":"book","command":"lua /reader.lua","column":0,"row":0},
+  {"name":"Scan books","icon":"magnifying-glass","command":"lua /imp_scan.lua","column":1,"row":0},
+  {"name":"Apps","icon":"home","command":"lua /page1.lua","column":0,"row":1},
+  {"name":"Games","icon":"play-circle","command":"lua /page2.lua","column":1,"row":1}
+ ]
+}
