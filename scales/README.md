@@ -1,5 +1,30 @@
 # Guitar scales app for the Sticky
 
+I built this because I realised how often I go looking things up just to find something new to learn on the guitar. Which scale, where the notes are, which chord fits. Now it all lives in one place on a device that fits in my pocket.
+
+## What it looks like
+These are photos from my Sticky, running in landscape.
+
+**A minor blues, dots.** The whole neck, with the root as a filled dot. The Label button switches to note names or degrees.
+
+![A minor blues on the neck, dots](images/minor-blues-dots.jpg)
+
+**Same scale, note names.** Handy when you want to know exactly what you are playing.
+
+![A minor blues on the neck, note names](images/minor-blues-notes.jpg)
+
+**Scale picker.** 27 scales in groups: blues and core, modes, minor, jazz, classical and flamenco.
+
+![Scale picker](images/scale-picker.jpg)
+
+**Tuning picker.** Standard, drop D, half step down, the open tunings and DADGAD, so the blues players are covered.
+
+![Tuning picker](images/tuning-picker.jpg)
+
+**Triad finder.** Pick a string set and an inversion and it shows the three notes with the frets to play. Here it is A minor, root position, on the 5-4-3 strings.
+
+![Triad finder showing A minor on strings 5-4-3](images/triad-finder.jpg)
+
 ## Install
 1. Copy `scales.lua` to the root of the SD card.
 2. Optional: copy `add_scales_tile.lua` to the SD card and run it once (`lua /add_scales_tile.lua`) to add a Scales tile to the Apps launcher page. It uses the first free cell, backs up the launcher file first, and is safe to re-run.
