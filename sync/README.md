@@ -91,4 +91,4 @@ If you paste in a newer `Code.gs`: keep your own `KEY` line, save, run **authori
 
 ## Not tested yet
 
-I have not confirmed these on my Sticky, so treat them as unproven: the `.drive.md` clash copy, Wi-Fi switching off again after a sync, files close to 64 KB, non-English text, and syncing a folder shared in from another account. If you try one, please open an issue and tell me what happened.
+I have not confirmed these on my Sticky, so treat them as unproven: the `.drive.md` clash copy, files close to 64 KB, non-English text, and syncing a folder shared in from another account. If you try one, please open an issue and tell me what happened.
